@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /_reference/
+Disallow: /assets/
+Disallow: /inc/
+
+Sitemap: https://www.southerncountiesmodelrailways.com/sitemap.xml
