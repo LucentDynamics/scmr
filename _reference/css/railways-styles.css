@@ -1,0 +1,292 @@
+/* old-code*/
+.stardos-stencil-regular {
+  font-family: "Stardos Stencil", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.stardos-stencil-bold {
+  font-family: "Stardos Stencil", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.staatliches-regular {
+  font-family: "Staatliches", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.header-telephone {
+
+  font-family: "Stardos Stencil", serif;
+  font-weight: 700;
+  font-style: normal;
+    font-size:2.5em;
+    text-align:center;
+
+}
+
+.header-telephone a {
+
+
+    color:#000;
+    text-decoration:none;
+
+}
+
+@media (min-width:992px) {
+
+    .header-telephone {
+
+        font-size:5em;
+
+    }
+
+}
+/* old-code*/
+
+
+
+
+
+
+/* header */
+        .phone-number {
+            color: #003366;
+            font-weight: 800;
+        }
+        .social-icon {
+            background-color: #0099cc;
+            color: white;
+            width: 38px;
+            height: 38px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            border-radius: 50%;
+            margin-left: 8px;
+            transition: background-color 0.3s ease;
+        }
+        .social-icon:hover {
+            background-color: #0077a3;
+            color: white;
+        }
+        .main-nav {
+            border-top: 1px solid #e0e0e0;
+            border-bottom: 1px solid #e0e0e0;
+            background-color:#09C;
+        }
+        .nav-link {
+            color: #FFF !important;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+        }
+        .nav-link:hover {
+
+            font-weight: 800;
+            color: #ffffe0 !important;
+
+        }
+        
+        /* Mobile-specific adjustments */
+        @media (max-width: 768px) {
+            .navbar-nav .nav-item {
+                border-bottom: 1px solid #f0f0f0;
+            }
+            .navbar-nav .nav-item:last-child {
+                border-bottom: none;
+            }
+            .nav-link {
+                padding: 12px 0;
+            }
+        }
+
+
+        .navbar-toggler {
+
+            background-color:#FFF;
+
+        }
+
+        .logo-title {
+
+            font-size:36px;
+            font-weight:800;
+
+}
+/* end-header */
+
+
+
+
+
+
+h1 {
+
+  font-family: "Kanit", serif;
+  font-weight: 800;
+  font-style: normal;
+  font-size:2em;
+  text-align:center;
+    text-transform:uppercase;
+  line-height:1;
+  margin-bottom:50px;
+
+}
+
+h1 span {
+
+  font-weight:500;
+  font-size:0.5em;
+    color:#26229b;
+
+}
+
+
+h2 {
+
+  font-family: "Kanit", serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size:1.75em;
+    text-transform:uppercase;
+
+}
+
+
+h3 {
+
+  font-family: "Kanit", serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size:1.25em;
+    text-transform:uppercase;
+
+}
+
+p {
+
+  font-family: "Kanit", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size:1em;
+
+}
+
+@media (min-width:768px) {
+
+    h1 {
+
+      font-size:4em;
+
+    }
+
+    h2 {
+
+      font-size:2.5em;
+
+    }
+
+
+    h3 {
+
+      font-size:2em;
+
+    }
+
+    p {
+
+      font-size:1.5em;
+
+    }
+
+}
+
+
+
+
+/* areas covered */
+.areas-container {
+
+    border:40px solid #CCC;
+    margin-bottom:2em;
+    padding:2em;
+
+}
+
+.areas-container p {
+
+    margin-bottom:1em;
+    font-size:1.25em;
+
+}
+
+/* end areas covered */
+
+
+
+
+
+.category-heading {
+
+    padding:20px 20px 25px;
+    font-family: "Kanit", serif;
+    font-weight: 800;
+    font-size:1.5em;
+    text-align:center;
+    color:#777;
+
+
+}
+
+.category-heading span {
+
+    color:#000;
+
+}
+
+
+
+
+.railway-container {
+
+    background-color: #d7f2ff;
+    border:40px solid #006DD9;
+    margin-bottom:2em;
+    padding:2em;
+
+}
+
+.railway-container em {
+
+    font-size:0.75em;
+    color:#26229b;
+
+}
+
+
+
+
+
+.contact-container {
+
+    border:40px solid #7bd480;
+    margin-bottom:2em;
+    padding:2em;
+
+}
+
+
+
+.site-version {
+
+    padding:20px 0;
+    font-size:12px;
+    text-align:center;
+
+}
