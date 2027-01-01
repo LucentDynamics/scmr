@@ -72,7 +72,7 @@ require $_SERVER['DOCUMENT_ROOT'] . '/inc/nav.php';
         <li><strong>OO gauge.</strong> The scale most British collections are built in. <a href="/what-we-buy/hornby/">Hornby</a> and <a href="/what-we-buy/bachmann/">Bachmann Branchline</a> are the names we see most often, alongside <a href="/what-we-buy/wrenn/">Wrenn</a> and other collectors’ makes.</li>
         <li><strong>O gauge.</strong> Larger locomotives and stock, including <a href="/what-we-buy/o-gauge-brass-kits/">Heljan, Dapol, and brass or finescale kits</a>. A single well-kept O gauge locomotive can matter as much as a cupboard of OO.</li>
         <li><strong>N gauge.</strong> Complete N scale collections, not just a lone locomotive. <a href="/what-we-buy/graham-farish/">Graham Farish by Bachmann</a> is the British range we are asked for most.</li>
-        <li><strong>G gauge and garden railways.</strong> Larger outdoor stock, where it is part of a collection we can collect and move safely.</li>
+        <li><strong><a href="#lgb-garden-railways">G gauge and garden railways</a>.</strong> Larger outdoor stock, where it is part of a collection we can collect and move safely.</li>
         <li><strong>Gauge 1.</strong> Coarse scale and finescale Gauge 1, including substantial locomotives that need a proper look rather than a guess from one photograph.</li>
         <li><strong>Live steam.</strong> Garden and larger-scale live steam locomotives, valued with the same care as the electric stock. Tell us the fuel, the gauge, and whether it has been steamed recently.</li>
       </ul>
@@ -86,6 +86,14 @@ require $_SERVER['DOCUMENT_ROOT'] . '/inc/nav.php';
         <img src="/img/general-photos/cards/model-railway-collection-with-layout.webp" width="800" height="600" alt="A home layout still set up, with locomotives, coaches, and boxes of stock on the baseboard" loading="lazy">
         <figcaption>Layouts are valued in the room, not from a single wide photograph.</figcaption>
       </figure>
+    </section>
+
+    <section class="page-section" id="lgb-garden-railways" aria-labelledby="lgb-garden-heading">
+      <h2 id="lgb-garden-heading">LGB and garden railway collections</h2>
+      <p class="measure">We buy LGB and other garden-scale G gauge collections where we can collect and move them safely. This includes locomotives, rolling stock and track, as well as whole garden layouts. Buildings that belong to a garden railway can also be included.</p>
+      <p class="measure">Send a few clear photographs or a rough list, together with your town or postcode, for a free initial valuation. You do not need to tidy the collection first. For a large collection or a layout, Grant can visit and look through it with you. The visit is free, and you are under no obligation to sell. If you accept an offer, we pay by instant bank transfer or in cash on the day. Read more about <a href="/valuations/">how valuations work</a>.</p>
+      <p class="measure">We are based in Bartley, in the New Forest, Hampshire. In Dorset, Christchurch, Bournemouth and Poole are familiar journeys, and we travel further west for collections that justify the journey; see <a href="/areas-covered/dorset/">collecting in Dorset</a>. We also regularly cover <a href="/areas-covered/">Hampshire, Wiltshire, Sussex and Surrey</a>.</p>
+      <p class="measure"><a href="/contact/">Ask about your LGB or garden railway collection</a>.</p>
     </section>
 
     <section class="page-section" aria-labelledby="older-heading">
